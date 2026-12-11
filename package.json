@@ -3,6 +3,6 @@
   "private": true,
   "scripts": {
     "backend": "npm --prefix ../ai-server run dev",
-    "frontend": "python3 -m http.server 5500"
+    "frontend": "printf 'Open http://localhost:5500/landing.html\\n' && python3 -m http.server 5500"
   }
 }
